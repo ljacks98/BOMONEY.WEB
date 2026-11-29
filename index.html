@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BOMONEY | VGELESS VIBES</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&display=swap">
 <style>
 :root{
   box-sizing:border-box;
@@ -38,9 +41,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 
 /* hero */
 .hero{padding:96px 0 80px;background:radial-gradient(900px 400px at 78% 0%,color-mix(in srgb,var(--gold) 20%,transparent),transparent),radial-gradient(750px 480px at 8% 100%,color-mix(in srgb,var(--red) 26%,transparent),transparent),var(--bg)}
-.hero h1{font-size:clamp(3.4rem,13vw,8rem);line-height:.95}
-.hero h1 .bo{color:var(--black);-webkit-text-stroke:2.5px var(--gold);text-stroke:2.5px var(--gold)}
-.hero h1 .money{color:var(--gold)}
+.hero h1{font-family:"Anton","Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(4rem,19vw,9.5rem);line-height:.88;letter-spacing:.01em;text-transform:uppercase;margin-top:8px;filter:drop-shadow(0 8px 28px rgba(0,0,0,.6))}
+.hero h1::after{content:"";display:block;width:clamp(90px,24vw,170px);height:3px;margin-top:16px;border-radius:2px;background:linear-gradient(90deg,var(--gold2),transparent)}
+.hero h1 .bo{color:var(--text)}
+.hero h1 .money{color:var(--gold2);background:linear-gradient(180deg,#fff3cf 0%,var(--gold2) 38%,var(--gold) 68%,#8f6a1c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .tag{margin:14px 0 0;font-size:1.1rem;color:var(--muted);max-width:560px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--gold);cursor:pointer;font-family:inherit}
